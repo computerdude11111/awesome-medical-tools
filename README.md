@@ -139,3 +139,36 @@ Found a broken link or want to add a resource? [Open an issue](https://github.co
 ---
 
 **Maintained by [MDTools.org](https://mdtools.org)** — Free clinical tools for healthcare professionals.
+
+## Pharmacy Tools
+
+Tools for pharmacists and pharmacy students.
+
+- [Prescription Refill Calculator](https://mdtools.org/prescription-refill-calculator) - Calculate refill dates based on fill date, day supply, and pickup window.
+- [Day Supply Calculator](https://mdtools.org/day-supply-calculator) - Calculate days supply from quantity, dose, and frequency.
+- [Medication Timing Calculator](https://mdtools.org/medication-times) - Calculate optimal medication timing for multi-dose regimens.
+- [Prescription Quantity Calculator](https://mdtools.org/prescription-quantity) - Calculate quantity needed for a given days supply.
+- [Pill Count Calculator](https://mdtools.org/pill-count) - Verify dispensed quantities against expected counts.
+- [Prescription Duration Calculator](https://mdtools.org/prescription-duration) - Calculate how long a prescription will last.
+- [Opioid MME Converter](https://mdtools.org/opioid-converter) - Morphine milligram equivalent calculations.
+
+## Psychiatry & Mental Health
+
+Screening tools and scoring systems for psychiatric assessment.
+
+- [PHQ-9 Depression Screen](https://mdtools.org/phq9) - Patient Health Questionnaire-9 for depression severity.
+- [GAD-7 Anxiety Screen](https://mdtools.org/gad7) - Generalized Anxiety Disorder 7-item scale.
+- [CIWA-Ar Score](https://mdtools.org/ciwa) - Clinical Institute Withdrawal Assessment for alcohol withdrawal.
+- [RASS Score](https://mdtools.org/rass) - Richmond Agitation-Sedation Scale for ICU patients.
+- [CAM-ICU](https://mdtools.org/cam-icu) - Confusion Assessment Method for the ICU.
+
+## Body Composition & Nutrition
+
+- [BMI Calculator](https://mdtools.org/bmi) - Body Mass Index with WHO classification.
+- [Reverse BMI Calculator](https://mdtools.org/reverse-bmi) - Calculate target weight for a desired BMI.
+- [Amputee BMI Calculator](https://mdtools.org/amputee-bmi) - Adjusted BMI for amputees.
+- [Body Fat Calculator](https://mdtools.org/body-fat) - Estimate body fat percentage.
+- [TDEE Calculator](https://mdtools.org/tdee) - Total Daily Energy Expenditure.
+- [BSA Calculator](https://mdtools.org/bsa) - Body Surface Area (Mosteller, DuBois, Haycock).
+- [IBW Calculator](https://mdtools.org/ibw) - Ideal Body Weight (Devine formula).
+- [Maintenance Fluids](https://mdtools.org/maintenance-fluids) - Holliday-Segar method (4-2-1 rule).
