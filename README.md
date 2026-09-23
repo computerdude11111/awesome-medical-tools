@@ -23,6 +23,7 @@ Complete platforms with multiple clinical calculators.
 - [ClinCalc](https://clincalc.com) - Clinical calculators focused on pharmacy and drug dosing.
 - [MedCalc 3000](https://medicalcalculator.com) - Web-based medical calculator collection.
 - [ARUP Lab Test Interpretation](https://www.aruplab.com/Testing/Lab-Test-Interpretation) - Lab test reference with clinical interpretation.
+- [Yuan Doctor (元医生)](https://www.yuandoctor.com/en/tools/nihss) - Free bedside clinical calculators and pathways for licensed clinicians; browser-local compute (no patient-data upload). Example: [NIHSS](https://www.yuandoctor.com/en/tools/nihss) · [zh NIHSS](https://www.yuandoctor.com/linchuang/nihss) · [sepsis pathway](https://www.yuandoctor.com/r/sepsis). Developed and reviewed with a tertiary-hospital clinician team.
 
 ## Individual Calculators
 
