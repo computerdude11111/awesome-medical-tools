@@ -19,9 +19,11 @@ Complete platforms with multiple clinical calculators.
 
 - [MDTools.org](https://mdtools.org) - 100+ free clinical calculators and lab references. No sign-up, no ads. Available in English and German. Open source on [GitHub](https://github.com/computerdude11111/mdtools).
 - [MDCalc](https://www.mdcalc.com) - Large collection of clinical calculators with evidence-based content.
+- [AIhaoyisheng (AI好医生)](https://aihaoyisheng.com/en) - Free multilingual bedside calculators (483+), guideline pathways, and research stats for licensed clinicians. Computed in-browser; data never uploaded.
 - [ClinCalc](https://clincalc.com) - Clinical calculators focused on pharmacy and drug dosing.
 - [MedCalc 3000](https://medicalcalculator.com) - Web-based medical calculator collection.
 - [ARUP Lab Test Interpretation](https://www.aruplab.com/Testing/Lab-Test-Interpretation) - Lab test reference with clinical interpretation.
+- [Yuan Doctor (元医生)](https://www.yuandoctor.com/en/tools/nihss) - Free bedside clinical calculators and pathways for licensed clinicians; browser-local compute (no patient-data upload). Example: [NIHSS](https://www.yuandoctor.com/en/tools/nihss) · [zh NIHSS](https://www.yuandoctor.com/linchuang/nihss) · [sepsis pathway](https://www.yuandoctor.com/r/sepsis). Developed and reviewed with a tertiary-hospital clinician team.
 
 ## Individual Calculators
 
